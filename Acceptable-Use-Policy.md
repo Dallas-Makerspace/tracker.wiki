@@ -1,5 +1,7 @@
 # Computer Network and Internet Access Policy
 
+_**DRAFT**_ - 10/02/2017
+
 This License Agreement (herein referred to as “Agreement”) is between Dallas Makerspace (herein referred to "Company" or "The Company") and you, (“Licensee”).
 BY ACCEPTING THIS AGREEMENT, EITHER BY COMPLETING THE ONLINE APPLICATION PROCESS OR BY CONTINUED USE OF SECURITY VENDOR NETWORK INDICATING ACCEPTANCE OF THIS AGREEMENT, LICENSEE AGREES TO BE BOUND BY THE FOLLOWING AGREEMENT.<p>
 
