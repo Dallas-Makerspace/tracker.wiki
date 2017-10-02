@@ -37,5 +37,21 @@ The Internet is a constantly growing worldwide network of computers and servers 
 <h3>Blocking Sites With Non-productive Content</h3>
 <p>The Company has the right to utilize hardware and software that makes it possible to identify and block access to Internet sites containing non-work-related content such as (but not limited to) Drug Abuse; Hacking; Illegal or Unethical; Discrimination; Violence; Proxy Avoidance; Plagiarism; Child Abuse; Alternative Beliefs; Adult Materials; Advocacy Organizations; Gambling; Online Gaming; Extremist Groups; Nudity and Risqué; Pornography; Tasteless; Weapons; Sexual Content; Sex Education; Alcohol; Tobacco; Lingerie and Swimsuit; Sports; Hunting; War Games; Online Gaming; Freeware and Software Downloads; File Sharing and Offsite Storage; Streaming Media; Peer-to-peer File Sharing; Internet Radio or TV; Internet Telephony; Online Shopping; Malicious Websites; Phishing; SPAM; Advertising; Brokerage and Trading; Web-Based Personal Email; Entertainment; Arts and Culture; Education; Health and Wellness; Job Search; Medicine; News and Media; Social Networking; Political Organizations; Reference; Religion; Travel; Personal Vehicles; Dynamic Content; Folklore; Web Chat; Instant Messaging or IM; Newsgroups and Message Boards; Digital Postcards; Education; Real Estate; Restaurant or Dining; Personal Websites or Blogs; Content Servers; Domain Parking; Personal Privacy; Finance and Banking; Search Engines and Portals; Government and Legal Organizations; Web Hosting; Secure Sites; or Web-based Applications.</p>
 
-<h3>Acknowledgement of Understanding</h3>
-<p>I have read and agree to comply with the terms of this policy governing the use of The Company's computer network. I understand that violation of this policy may result in disciplinary action, including possible termination and civil and criminal penalties.</p>
+### Disclaimer of Warranties
+
+THE SERVICE IS PROVIDED ON AN "AS IS" BASIS AND WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, WARRANTIES OF TITLE, MERCHANTABILITY, NON-INFRINGEMENT, OR FITNESS FOR A PARTICULAR PURPOSE WHICH ARE EXPRESSLY DISCLAIMED. YOU ASSUME ALL RESPONSIBILITY AND RISK FOR USE OF THE SERVICE. THE COMPANY DOES NOT AUTHORIZE ANYONE TO MAKE A WARRANTY OF ANY KIND ON OUR BEHALF AND YOU SHOULD NOT RELY ON ANY SUCH STATEMENT. NEITHER WE NOR OUR OFFICERS, DIRECTORS, EMPLOYEES, MANAGERS, AGENTS, DEALERS, SUPPLIERS, PARENTS, SUBSIDIARIES OR AFFILIATES WARRANT THAT THE INFORMATION, PRODUCTS, PROCESSES, AND/OR SERVICES AVAILABLE THROUGH THE SERVICE WILL BE UNINTERRUPTED, ALWAYS AVAILABLE, ACCURATE, COMPLETE, USEFUL, FUNCTIONAL OR ERROR FREE. 
+
+### Limitation of Liability 
+
+EVEN IF THE COMPANY HAS BEEN ADVISED OF THE POSSIBILITY OF DAMAGES, WE WILL NOT BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY DAMAGES ARISING FROM USE OF THE SERVICE, INCLUDING WITHOUT LIMITATION: PUNITIVE, EXEMPLARY, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, LOSS OF PRIVACY OR SECURITY DAMAGES; PERSONAL INJURY OR PROPERTY DAMAGES; OR ANY DAMAGES WHATSOEVER RESULTING FROM INTERRUPTION OR FAILURE OF SERVICE, LOST PROFITS, LOSS OF BUSINESS, LOSS OF DATA, LOSS DUE TO UNAUTHORIZED ACCESS OR DUE TO VIRUSES OR OTHER HARMFUL COMPONENTS, COST OF REPLACEMENT PRODUCTS AND SERVICES, THE INABILITY TO USE THE SERVICE, THE CONTENT OF ANY DATA TRANSMISSION, COMMUNICATION OR MESSAGE TRANSMITTED TO OR RECEIVED BY YOUR DEVICE, ACCESS TO THE WORLD WIDE WEB, THE INTERCEPTION OR LOSS OF ANY DATA OR TRANSMISSION, OR LOSSES RESULTING FROM ANY GOODS OR SERVICES PURCHASED OR MESSAGES OR DATA RECEIVED OR TRANSACTIONS ENTERED INTO THROUGH THE SERVICE. 
+
+### Class Action Waiver
+
+WHETHER IN COURT, SMALL CLAIMS COURT, OR ARBITRATION, LICENSEE AND THE COMPANY MAY ONLY BRING CLAIMS AGAINST EACH OTHER IN AN INDIVIDUAL CAPACITY AND NOT AS A CLASS REPRESENTATIVE OR A CLASS MEMBER IN A CLASS OR REPRESENTATIVE ACTION. 
+
+### Termination
+
+The Company reserves the right to cancel this agreement immediately if any of the following happens: (a) Licensee breaks an important condition of this agreement and/or a number of less important conditions as determined by The Company.
+
+### Acknowledgement of Understanding
+I have read and agree to comply with the terms of this policy governing the use of The Company's computer network. I understand that violation of this policy may result in disciplinary action, including possible termination of membership, banning of use from resources provided by The Company, and civil and/or criminal penalties.
