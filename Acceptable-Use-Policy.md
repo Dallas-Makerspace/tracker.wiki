@@ -53,7 +53,7 @@ WHETHER IN COURT, SMALL CLAIMS COURT, OR ARBITRATION, LICENSEE AND THE COMPANY M
 
 ### Termination
 
-The Company reserves the right to cancel this agreement immediately if any of the following happens: (a) Licensee breaks an important condition of this agreement and/or a number of less important conditions as determined by The Company.
+The Company reserves the right to cancel this agreement immediately if any of the following happens: a) Licensee breaks an important condition of this agreement and/or a number of less important conditions as determined by The Company.
 
 ### Acknowledgement of Understanding
 I have read and agree to comply with the terms of this policy governing the use of The Company's computer network. I understand that violation of this policy may result in disciplinary action, including possible termination of membership, banning of use from resources provided by The Company, and civil and/or criminal penalties.
