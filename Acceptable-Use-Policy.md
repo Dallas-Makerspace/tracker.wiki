@@ -3,7 +3,7 @@
 _**DRAFT**_ - 10/02/2017
 
 This License Agreement (herein referred to as “Agreement”) is between Dallas Makerspace (herein referred to "Company" or "The Company") and you, (“Licensee”).
-BY ACCEPTING THIS AGREEMENT, EITHER BY COMPLETING THE ONLINE APPLICATION PROCESS OR BY CONTINUED USE OF SECURITY VENDOR NETWORK INDICATING ACCEPTANCE OF THIS AGREEMENT, LICENSEE AGREES TO BE BOUND BY THE FOLLOWING AGREEMENT.<p>
+BY ACCEPTING THIS AGREEMENT, EITHER BY COMPLETING THE ONLINE APPLICATION PROCESS OR BY CONTINUED USE OF PROVIDED COMPUTER NETWORK INDICATING ACCEPTANCE OF THIS AGREEMENT, LICENSEE AGREES TO BE BOUND BY THE FOLLOWING AGREEMENT.<p>
 
 ## Disclaimer
 The Internet is a constantly growing worldwide network of computers and servers that contain millions of pages of information. Users are cautioned that many of these pages include offensive, sexually explicit, and inappropriate material. Users are further cautioned that it is difficult to avoid at least some contact with this material while using the Internet. Even innocuous search requests may lead to sites with highly offensive content. Additionally, having an e-mail address on the Internet may lead to receipt of unsolicited e-mail containing offensive content. Employees and users (herein referred to as “Users,” or “User”) accessing the Internet do so at their own risk and understand and agree that The Company is not responsible for material viewed or downloaded by users from the Internet. To minimize these risks, your use of the Internet at this Access Point and Computer Network is governed by the following policy:</p>
